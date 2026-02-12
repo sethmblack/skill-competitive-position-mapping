@@ -1,11 +1,10 @@
 ---
 name: competitive-position-mapping
-description: Map the competitive landscape by identifying strategic groups and a company's
-  position relative to competitors using Porter's strategic group analysis framework.
+description: Map the competitive landscape by identifying strategic groups and a company's position relative to competitors using Porter's strategic group analysis framework.
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - competitive-position-mapping
 - writing
