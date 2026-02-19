@@ -3,7 +3,7 @@ name: competitive-position-mapping
 description: Map the competitive landscape by identifying strategic groups and a company's position relative to competitors using Porter's strategic group analysis framework.
 license: MIT
 metadata:
-  version: 1.0.3635
+  version: 1.0.3636
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
